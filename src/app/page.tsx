@@ -4,8 +4,7 @@ import SimpleHero from '@/components/sections/layouts/hero/SimpleHero';
 import MinimalAbout from '@/components/sections/layouts/about/MinimalAbout';
 import SimpleKPIBento from '@/components/bento/SimpleKPIBento';
 import SimpleStepsBento from '@/components/bento/SimpleStepsBento';
-import ContactForm from '@/components/sections/layouts/contact/ContactForm';
-import FooterLogoComponent from '@/components/sections/layouts/footer/FooterLogoComponent';
+import SimpleFooter from '@/components/sections/layouts/footer/SimpleFooter';
 
 const App = () => {
   return (
@@ -22,11 +21,8 @@ const App = () => {
       <section id="testimonials" className="bg-gray-50 py-20">
         <SimpleStepsBento items={[{ title: 'John Doe', description: 'Incredible service and support!' }, { title: 'Jane Smith', description: 'Highly recommend for anyone looking for quality!' }]} className="gap-4" />
       </section>
-      <section id="contact" className="bg-white py-20">
-        <ContactForm />
-      </section>
       <footer className="bg-gray-50 py-10">
-        <FooterLogoComponent logoSrc="/images/logo.svg" logoAlt="Company Logo" logoText="© 2023 Our Business" className="flex justify-center items-center" svgClassName="h-8" />
+        <SimpleFooter columns={[{ title: 'Resources', items: [{ label: 'Privacy Policy', onClick: () => {} }] }]} copyrightText="© 2023 Our Business" onPrivacyClick={() => {}} />
       </footer>
     </SiteThemeProvider>
   );
